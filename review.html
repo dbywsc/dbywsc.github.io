@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang = "zh-cn">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <title>竞赛合集</title>
+
+        <link rel = "stylesheet" href = "css/style.css">
+        <link rel = "stylesheet" href = "css/head.css">
+        <link rel = "stylesheet" href = "css/slider.css">
+        <link rel = "stylesheet" href = "css/contests.css">
+    </head>
+    <body>
+        <!-- 头部区域 -->
+        <header>
+            <div class = "main-header">
+                <div class = "container">
+                    <div class = "logo-search">
+                    <div class="logo">
+                        <img src="src/img/logo.png" alt="logo" class="logo-img">
+                        三晋多校大学生程序设计竞赛
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <nav>
+                <div class = "container">
+                    <ul class = "main-nav">
+                        <li><a href = "index.html">首页</a></li>
+                        <li><a href = "about.html">关于我们</a></li>
+                        <li><a href = "cases.html">成功案例</a></li>
+                        <li><a href = "contests.html">竞赛合集</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+                <main class="container" style="padding:18px 15px 48px;">
+                    <section class="cases-list" aria-label="成功案例列表">
+                        <article class="case-card">
+                            <div class="case-thumb"><img src="src/img/cases/logo.png"></div>
+                            <div class="case-body">
+                                <h3>第一节三晋多校ACM队招新联赛讲题与滚榜</h3>
+                                <button class="btn" data-index="0">播放视频</button>
+                            </div>
+                        </article>
+                    </section>
+
+
+                    <!-- 模态：在此播放嵌入视频 -->
+                    <div id="cases-modal" class="cases-modal" aria-hidden="true" role="dialog" aria-modal="true">
+                        <div class="cases-modal-overlay" data-close></div>
+                        <div class="cases-modal-panel" role="document" aria-labelledby="cases-modal-title">
+                            <header class="cases-modal-header">
+                                <h2 id="cases-modal-title">案例详情</h2>
+                                <button class="cases-modal-close" aria-label="关闭" data-close>&times;</button>
+                            </header>
+                            <div class="cases-modal-body" id="cases-modal-body">
+                            </div>
+                            <footer class="cases-modal-footer">
+                                <button class="btn" data-close>关闭</button>
+                            </footer>
+                        </div>
+                    </div>
+                </main>
+    <link rel="stylesheet" href="css/cases.css">
+    <script src="js/review.js"></script>
+    </body>
+ </html>

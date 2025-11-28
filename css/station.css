@@ -1,0 +1,163 @@
+/* 分站样式（美化版，针对 station.html 保持现有结构） */
+.station-section {
+  margin: 28px 0;
+  padding: 10px 0 30px;
+}
+.station-section .section-title {
+  margin-bottom: 12px;
+  font-size: 22px;
+  color: #1f3240;
+  letter-spacing: 0.2px;
+}
+
+/* Grid 布局与间距 */
+.station-grid {
+  display: grid;
+  /* 更合理的最小列宽，避免在桌面被压成一列 */
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* 卡片视觉 */
+.station-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(24,40,60,0.06);
+  display: flex;
+  flex-direction: column; /* 默认：竖向（移动端友好） */
+  transition: transform .22s cubic-bezier(.25,.8,.25,1), box-shadow .22s ease;
+  border: 1px solid rgba(15,35,60,0.03);
+}
+.station-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(24,40,60,0.12);
+}
+
+/* 图片区域：小屏显示圆形 avatar 样式 */
+.station-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 18px 0 6px;
+  background: linear-gradient(180deg, #fbfdff, #ffffff);
+  overflow: visible;
+  position: relative;
+}
+.station-image img {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  box-shadow: 0 6px 18px rgba(24,40,60,0.12);
+  border: 3px solid #fff;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.station-card:hover .station-image img { transform: scale(1.06); box-shadow: 0 18px 40px rgba(24,40,60,0.14); }
+
+/* 卡片正文（默认居中，移动端友好） */
+.station-body {
+  padding: 12px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 88px;
+  align-items: center;
+  text-align: center;
+}
+.station-body h3 {
+  font-size: 17px;
+  color: #0f3a44;
+  margin: 0;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.station-meta {
+  color: #66707a;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+/* 操作区：链接与按钮 */
+.station-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 6px;
+}
+.station-actions .card-link {
+  color: #2e86de;
+  font-weight: 600;
+}
+.station-actions .btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  border: 1px solid rgba(30,130,220,0.12);
+  background: #fff;
+  cursor: pointer;
+}
+.station-actions .btn-outline {
+  border: 1px solid #2e86de;
+  color: #2e86de;
+  background: transparent;
+}
+
+/* 大屏样式：横向卡片（图片左、内容右），文本左对齐 */
+@media (min-width: 900px) {
+  .station-card {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .station-image {
+    /* 左侧缩略图区域，去除上下内边距以填满高度 */
+    width: 200px;
+    min-width: 200px;
+    padding: 0;
+    height: auto;
+    display: block;
+    background: transparent;
+    overflow: hidden;
+    flex: 0 0 200px;
+  }
+  .station-image figure { margin: 0; height: 100%; }
+  .station-image img {
+    /* 横向卡片时使用矩形缩略图，圆角统一 */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+    border: none;
+    box-shadow: none;
+  }
+
+  .station-body {
+    align-items: flex-start;
+    text-align: left;
+    padding: 16px 18px;
+    flex: 1;
+  }
+
+  .station-actions {
+    justify-content: flex-end;
+    width: 100%;
+  }
+}
+
+/* 响应式细化 */
+@media (max-width: 992px) {
+  .station-grid { gap: 16px; }
+  .station-image { padding: 14px 0 6px; }
+  .station-image img { width: 80px; height: 80px; }
+  .station-body { padding: 10px 12px 14px; }
+}
+@media (max-width: 600px) {
+  .station-image { padding: 10px 0 6px; }
+  .station-image img { width: 64px; height: 64px; }
+  .station-body { padding: 10px 12px 14px; }
+  .station-body h3 { font-size: 15px; }
+}

@@ -1,0 +1,146 @@
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header {
+    padding: 15px 0;
+}
+
+.main-header .container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding-left: 0;
+}
+
+/* 顶部信息栏 */
+.top-bar {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.user-actions a {
+    margin-left: 15px;
+    color: #ecf0f1;
+}
+
+.user-actions a:hover {
+    color: #3498db;
+}
+
+.logo-search {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2c3e50;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.search-box {
+    display: flex;
+    width: 360px;
+}
+
+.logo-img {
+        /* 保持宽高比，优先按高度缩放以保证视觉统一 */
+        height: 72px;
+        width: auto;
+        display: block;
+        object-fit: contain;
+        /* 在部分浏览器上启用更清晰的图像渲染（尽量避免模糊） */
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+}
+
+@media (max-width: 992px) {
+    .logo-img { height: 48px; }
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-right: none;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 0 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+nav {
+    background-color: #34495e;
+}
+
+.main-nav {
+    display: flex;
+    gap: 8px;
+}
+
+.main-nav li {
+    position: relative;
+}
+
+.main-nav > li > a {
+    display: block;
+    padding: 12px 18px;
+    color: #fff;
+    transition: background-color 0.25s, transform 0.15s;
+    border-radius:6px;
+}
+
+.main-nav > li > a:hover {
+    background-color: #2c3e50;
+    transform: translateY(-2px);
+}
+
+.main-nav > li:hover .submenu {
+    display: block;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    min-width: 200px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.submenu li a {
+    display: block;
+    padding: 12px 20px;
+    color: #333;
+    border-bottom: 1px solid #eee;
+}
+
+.submenu li a:hover {
+    background-color: #f5f5f5;
+}
