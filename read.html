@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>在线阅读 - AlgorithmPPT 预览</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/head.css">
+    <link rel="stylesheet" href="css/read.css">
+  </head>
+  <body>
+    <header>
+      <div class="main-header">
+        <div class="container">
+          <div class="logo-search">
+            <div class="logo">
+              <img src="src/img/logo.png" alt="logo" class="logo-img">
+              三晋多校大学生程序设计竞赛
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav>
+        <div class="container">
+          <ul class="main-nav">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="cases.html">成功案例</a></li>
+            <li><a href="contests.html">竞赛合集</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container page-main" style="padding:24px 15px;">
+      <section class="hero" style="margin-bottom:18px;">
+        <div class="hero-info">
+          <h1>目录</h1>
+        </div>
+      </section>
+
+      <section class="read-list" aria-label="PPT 列表">
+        <!-- 列表由 js/read.js 动态渲染 -->
+        <div id="ppt-list" class="ppt-list"></div>
+      </section>
+    </main>
+
+    <script src="js/read.js"></script>
+  </body>
+</html>
